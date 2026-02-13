@@ -123,7 +123,12 @@ include 'connect.php';
                                 <td>'.$email.'</td>
                                 <td>'.$mobile.'</td>
                                 <td>'.$password.'</td>
-                              </tr>';
+    
+                              <td>
+                                <a href="update.php?updateid='.$id.'" class="btn-op btn-update">Update</a>
+                                <a href="delete.php?deleteid='.$id.'" class="btn-op btn-delete">Delete</a>
+                              </td>
+                            </tr>';
                         }
                     }
                 ?>
